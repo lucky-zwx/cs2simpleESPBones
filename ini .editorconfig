@@ -1,0 +1,22 @@
+# EditorConfig 用于为整个代码库强制一致的编码和基本编辑器行为
+# 放在仓库根目录以便被 Visual Studio / VSCode / Rider 等识别
+root = true
+
+[*]
+# 使用 UTF-8（不包含 BOM），如果你需要 BOM 请改为 "utf-8-bom"
+charset = utf-8
+
+# 统一行尾，适合跨平台项目
+end_of_line = lf
+
+# 保证文件以换行结束
+insert_final_newline = true
+
+# 保存时去除行尾空格
+trim_trailing_whitespace = true
+
+# 可选：对特定文件类型强制其它设置，例如 C# 源码
+[*.{cs,csx}]
+charset = utf-8
+indent_style = space
+indent_size = 4
